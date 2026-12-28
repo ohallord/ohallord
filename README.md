@@ -10,8 +10,8 @@ At home I run a small k3s cluster managed with GitOps. It's where I try ideas be
 
 ## Projects
 
-- [heimdall](https://github.com/ohallord/heimdall) is a self-hosted monitoring and security console for servers, Docker and Kubernetes. Agents only connect outbound, and it handles vulnerability scanning, log-based threat detection, OpenTelemetry APM and alerting.
-- [cinebarn](https://github.com/ohallord/cinebarn) is a self-hosted portal for a movie and TV library. It handles requests with approval and per-user permissions, inventory search, duplicate ranking, cleanup, a verified file mover, Radarr/Sonarr/Plex/Jellyfin/Emby integration, and optional H.265 conversion on NVIDIA, Intel or AMD hardware.
+- [heimdall](https://github.com/ohallord/heimdall) is a self-hosted monitoring and security console for servers, Docker and Kubernetes. Agents only connect outbound, and it handles vulnerability scanning, log-based threat detection, OpenTelemetry APM and alerting. Docs: [heimdallmonitoring.dev](https://heimdallmonitoring.dev/)
+- [cinebarn](https://github.com/ohallord/cinebarn) is a self-hosted portal for a movie and TV library. It handles requests with approval and per-user permissions, inventory search, duplicate ranking, cleanup, a verified file mover, Radarr/Sonarr/Plex/Jellyfin/Emby integration, and optional H.265 conversion on NVIDIA, Intel or AMD hardware. Docs: [docs.cinebarn.io](https://docs.cinebarn.io/)
 - [unifi-route53-ddns-serverless](https://github.com/ohallord/unifi-route53-ddns-serverless) is dynamic DNS for UniFi gateways on Route 53. I built it because I didn't want to pay for a DDNS service for a domain I already host on AWS.
 
 ## Tools I use most
